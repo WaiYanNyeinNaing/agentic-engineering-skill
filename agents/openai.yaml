@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic Engineering"
+  short_description: "Reusable agentic work standards"
+  default_prompt: "Use $agentic-engineering to plan, validate, and document this engineering session."

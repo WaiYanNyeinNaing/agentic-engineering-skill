@@ -1,0 +1,27 @@
+# Agentic Engineering Skill
+
+> Codex skill for reusable agentic engineering standards: context, validation, tooling, codebase docs, and compound engineering.
+
+## Primary Docs
+
+- [README](README.md): purpose, install, usage, validation, and scope
+- [Agent Rules](AGENTS.md): repo rules, commands, map, validation gate
+- [Skill](SKILL.md): trigger metadata and core workflow
+
+## References
+
+- [Context Engineering](references/context-engineering.md): durable context notes and handoffs
+- [Agentic Validation](references/agentic-validation.md): validation loop and evidence matrix
+- [Agentic Tooling](references/agentic-tooling.md): shell, Git, browser, secret, runtime, and subagent hygiene
+- [Agentic Codebase](references/agentic-codebase.md): README, AGENTS.md, llms.txt, and codebase contracts
+- [Compound Engineering](references/compound-engineering.md): multi-component and multi-agent coordination
+
+## Runtime Files
+
+- [OpenAI UI Metadata](agents/openai.yaml): optional skill UI metadata
+
+## Hard Boundaries
+
+- Do not add secrets, credentials, private paths, `.env*`, SSH details, tokens, local runtime endpoints, or private workspace notes.
+- Keep workspace-specific rules outside this public repo.
+- Keep `SKILL.md` compact; put detailed guidance in `references/`.
