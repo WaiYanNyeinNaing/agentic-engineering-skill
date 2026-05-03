@@ -103,3 +103,7 @@ Exclude:
 ## Agent Handoff
 
 Future agents should start with [AGENTS.md](AGENTS.md), then use [llms.txt](llms.txt) as the compact repo map. Keep `SKILL.md` concise and put detailed guidance in `references/`.
+
+## Acknowledgments
+
+The agentic engineering breakdown and practices in this skill were inspired by the video [What is Agentic AI Engineering (Meta Staff Engineer Explains)](https://www.youtube.com/watch?v=FqPwHHrN1bg).
